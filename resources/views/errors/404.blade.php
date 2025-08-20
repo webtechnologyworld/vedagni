@@ -73,7 +73,7 @@
 <body>
     <div class="container">
         <div class="logo">
-            <img src="{{url('logo.jpg')}}" alt="Logo">
+            <img src="{{url('logo.png')}}" alt="Logo">
         </div>
         <h1>Oops! This page does not exists.</h1>
         <p>Go back to Home <a href="{{url('/')}}">click here</a></p>

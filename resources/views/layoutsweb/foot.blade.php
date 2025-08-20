@@ -3,7 +3,7 @@
                 <div class="footer-column three columns" id="footer-widget-1">
                     <div id="text-5" class="widget widget_text greennature-item greennature-widget">
                         <div class="textwidget">
-                            <p><img src="images/logo.jpg" style="width: 170px;" alt="" /></p>
+                            <p><img src="images/logo.png" style="width: 170px;" alt="" /></p>
                             <p>Vedagni is a leading consultancy and EPC company, led by IIT technocrats, specializing in the development of renewable energy projects (CBG, Hydrogen, Solar, Wind, Hydro Power).</p>
                         </div>
                     </div>

@@ -35,7 +35,7 @@
       "@type": "Organization",
       "name": "Vedagni",
       "url": "https://www.vedagni.in",
-      "logo": "https://www.vedagni.in/path-to-logo.jpg",
+      "logo": "https://www.vedagni.in/path-to-logo.png",
       "sameAs": [
         "https://www.facebook.com/Vedagni",
         "https://www.linkedin.com/company/Vedagni"

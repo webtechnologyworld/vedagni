@@ -62,7 +62,7 @@ $msg= $txt_1.$txt_2.$txt_3."%0A";
                     <div class="greennature-logo">
                         <div class="greennature-logo-inner">
                             <a href="{{url('/')}}">
-                                <img src="images/logo.jpg" height="20" alt="" /> </a>
+                                <img src="images/logo.png" height="20" alt="" /> </a>
                         </div>
                         <div class="greennature-responsive-navigation dl-menuwrapper" id="greennature-responsive-navigation">
                             <button class="dl-trigger">Open Menu</button>

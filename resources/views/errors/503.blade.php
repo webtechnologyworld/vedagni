@@ -73,7 +73,7 @@
 <body>
     <div class="container">
         <div class="logo">
-            <img src="{{url('logo.jpg')}}" alt="Logo">
+            <img src="{{url('logo.png')}}" alt="Logo">
         </div>
         <h1>We'll Be Back Soon!</h1>
         <p>Sorry for the inconvenience, but we’re performing some maintenance at the moment. We’ll be back online shortly!</p>
